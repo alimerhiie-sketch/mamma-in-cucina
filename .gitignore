@@ -1,0 +1,13 @@
+# Working notes — these stay on your machine.
+# They describe the pitch, the fallback photography and the outreach plan,
+# and the repo has to be public for GitHub Pages. Do not commit them.
+NOTES.md
+NOTES-images.md
+menu-source.pdf
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
